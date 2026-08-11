@@ -1,0 +1,35 @@
+database:
+  path: "data/ufc.db"
+
+scraping:
+  concurrency: 5
+  tab_recycle_after: 150
+  page_timeout_seconds: 15
+  max_retries: 4
+  retry_delay_seconds: 1
+  round_stats_retry_attempts: 3
+  worker_startup_stagger_seconds: 0.4
+
+browser:
+  headless: false
+  minimized: true
+  window_width: 1024
+  window_height: 768
+  block_images: true
+  disable_background_features: true
+
+urls:
+  events_list: "http://ufcstats.com/statistics/events/completed?page=all"
+  fighters_list: "http://ufcstats.com/statistics/fighters?char={letter}&page=all"
+
+pipeline:
+  scrape_events: true
+  scrape_fighters: true
+  export_csv: true
+  csv_output_path: "data/csv"
+
+logging:
+  # One of: DEBUG, INFO, WARNING, ERROR
+  # DEBUG = very detailed (for troubleshooting)
+  # INFO  = normal progress messages (recommended)
+  level: "INFO"

@@ -1,0 +1,11 @@
+/.pixi/
+__pycache__/
+*.py[cod]
+*.pyo
+.vscode/
+/data/csv/
+/data/*.json
+/data/*.db
+*.tmp
+*.temp
+*.bak
