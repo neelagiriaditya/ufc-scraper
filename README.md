@@ -1,3 +1,6 @@
+**Sponsored by Cito API: Need a live UFC REST API, fight-night odds, or bulk historical CSVs?**
+Real-time UFC & MMA fight stats, fighter records, and 25+ sportsbooks odds (free 30-day sample + REST API): [Cito UFC & MMA Data API](https://citoapi.com/ufc-historical-fight-stats-dataset/?utm_source=kaggle&utm_medium=dataset&utm_campaign=neelagiriaditya)
+
 # UFC Scraper
 
 Scrapes fighter, event, and fight data from [ufcstats.com](http://ufcstats.com) into a local SQLite database, then exports it to CSV — including a ready-to-use `master.csv` for ML work (one row per fight, both fighters' stats, everything from the round-by-round tables summed up).
